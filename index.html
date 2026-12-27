@@ -165,7 +165,7 @@ nav a{display:inline-block;line-height:1;text-align:center;padding:12px 9px;text
 <audio id="au" loop></audio>
 <script>
 // DATOS: completar acá
-const C={fecha:"2027-04-17T21:00:00-03:00",hora:"de 21:00 a 03:00 hs",salon:"Ble Eventos",direccion:"Av. Francisco Beiró 4526, C1419HZU, Ciudad Autónoma de Buenos Aires",whatsapp:"",planilla:"",alias:"",spotify:"https://open.spotify.com/playlist/6cbPQUD4MNJjGl5uVe71Dj?si=GnS5MiDiRcmXRKKWBX26lg&utm_source=whatsapp&pi=i13W7O4AR_yUg&sci=spotify%3Acard-config%3A4yPwUbBhdkkBA6aErmSjKI",musica:"tema.mp3"}; // fecha: "2027-03-20T21:30:00-03:00"
+const C={fecha:"2027-04-17T21:00:00-03:00",hora:"de 21:00 a 03:00 hs",salon:"Ble Eventos",direccion:"Av. Francisco Beiró 4526, C1419HZU, Ciudad Autónoma de Buenos Aires",whatsapp:"",planilla:"",alias:"",spotify:"https://open.spotify.com/playlist/6cbPQUD4MNJjGl5uVe71Dj?si=F9D3pqQ2QHOJpyO71l-FGQ&utm_source=copy-link&pt=faa00e8dfa0e4ebe44bb4a26295e57a4&pi=o9lKIgO6SGuWU&sci=spotify%3Acard-config%3A3oUg0PYhmnLeoRTBI9kaAf",musica:"tema.mp3"}; // fecha: "2027-03-20T21:30:00-03:00"
 const $=id=>document.getElementById(id);
 const F=C.fecha?new Date(C.fecha):null, tz={timeZone:"America/Argentina/Buenos_Aires"};
 $("fecha").textContent=F?F.toLocaleDateString("es-AR",{day:"numeric",month:"long",year:"numeric",...tz}):"Fecha a confirmar";
