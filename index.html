@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Mis 15 · Isabella">
+<meta property="og:description" content="Te invito a compartir conmigo una noche inolvidable.">
+<style>body{margin:0}img{max-width:100%}</style>
+<title>Mis 15 Isabella</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600;700&family=Cinzel:wght@400;500;600&display=swap">
+<style>
+/* una sola columna tipo app: portada, secciones, ventanas y barra inferior. Plata fija. */
+:root{--bg:#a9a8ac;--ink:#26252b;--soft:#55535c;--card:rgba(255,255,255,.72);--line:rgba(38,37,43,.18);--btn:#2c2b32;--on:#fff;
+--script:'Great Vibes',cursive;--serif:'Cormorant Garamond',Georgia,serif}
+body{background:var(--bg);color:var(--ink);font:600 18px/1.45 var(--serif);text-align:center}
+[hidden]{display:none!important}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main{position:relative;z-index:1;max-width:440px;margin:auto;padding:0 max(16px,env(safe-area-inset-left,0px)) 110px}
+section{padding:44px 0;display:flex;flex-direction:column;align-items:center;gap:14px;scroll-margin-top:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 20px;width:100%;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:12px}
+h1,h2{font:400 46px/1.15 var(--script);margin:0}h1{font-size:86px}
+p{margin:0}.caps{text-transform:uppercase;letter-spacing:.2em;font-size:14px}
+button,a.btn{font:700 15px var(--serif);text-transform:uppercase;letter-spacing:.14em;background:var(--btn);color:var(--on);border:0;border-radius:99px;padding:14px 26px;cursor:pointer;text-decoration:none}
+button.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.count{display:flex;gap:8px;font-variant-numeric:tabular-nums}
+.count div{width:70px;padding:10px 0;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.count b{display:block;font-size:32px}.count span{font-size:12px;text-transform:uppercase;letter-spacing:.1em}
+.photo{width:100%;aspect-ratio:4/5;border-radius:22px;border:2px dashed var(--soft);display:grid;place-items:center;color:var(--soft);background:var(--card);box-sizing:border-box}
+#gate{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;padding:24px}
+nav{position:fixed;z-index:3;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;background:var(--btn);border-radius:99px;padding:6px;width:max-content;max-width:calc(100% - 20px)}
+nav a{color:var(--on);text-decoration:none;font-size:14px;padding:9px 8px;border-radius:99px}
+dialog{border:0;border-radius:22px;background:#f4f3f6;color:var(--ink);padding:26px 20px;width:min(360px,calc(100% - 64px));text-align:center}
+dialog::backdrop{background:rgba(30,29,35,.6)}
+dialog>div{display:flex;flex-direction:column;gap:14px;align-items:center}
+input,select,textarea{font:600 17px var(--serif);width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+label{width:100%;text-align:left}.sel{user-select:all;word-break:break-word}
+
+:root{--blue:#2f6f9d;--sky:#8fc4e4;--paper:#f4f7fa}
+.paper{background:var(--paper);margin:0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:44px 22px;border-radius:26px;gap:16px}
+.paper h2{color:var(--blue);font-size:56px}
+.paper button,.paper a.btn{background:var(--blue);border-radius:10px;letter-spacing:.24em}
+.paper button.alt{background:transparent;color:var(--blue);border:2px solid var(--blue)}
+.frame{position:relative;width:100%;box-sizing:border-box;border:2px solid #5c9bc4;outline:0;box-shadow:inset 0 0 0 7px #d7e8f3,inset 0 0 0 9px var(--sky),0 12px 26px rgba(30,60,90,.14);border-radius:34px;padding:34px 22px 22px;display:flex;flex-direction:column;align-items:center;gap:10px;background:#fbfafa;margin-top:14px}
+.deco{position:absolute;width:74px;top:-30px}.ball{left:-12px}.fly{right:-8px}
+.kicker{color:var(--blue);letter-spacing:.34em;font-size:14px;text-transform:uppercase}
+.venue{font-size:30px;font-weight:700}
+.map{display:block;position:relative;width:100%;border-radius:12px;overflow:hidden;line-height:0}
+.map svg{width:100%;height:auto}
+.map span{position:absolute;left:10px;top:10px;background:#fff;color:#1a63c4;border-radius:4px;padding:8px 10px;font:600 14px/1 sans-serif;box-shadow:0 1px 5px rgba(0,0,0,.25)}
+.sw{display:flex;gap:22px;justify-content:center;font:600 12px var(--serif);letter-spacing:.16em;text-transform:uppercase}
+.sw i{display:block;width:60px;height:60px;border-radius:50%;margin:0 auto 8px;border:5px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.2);position:relative}
+.sw i::after{content:"";position:absolute;left:-6px;right:-6px;top:29px;height:2px;background:#222;transform:rotate(-45deg)}
+.attire{display:flex;gap:28px;justify-content:center;align-items:flex-end}
+.attire figure{margin:0;font:400 34px var(--script)}.attire svg{width:120px;height:200px;display:block}
+.alias{font-size:26px;font-weight:700;user-select:all;word-break:break-word}
+
+/* marco de estrellitas */
+.count{width:100%;gap:6px}.count div{flex:1;width:auto;min-width:0}
+.framed{position:relative;border:0!important}
+.framed>svg.marco{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;margin:0;color:var(--ink)}
+.card.framed,.frame.framed{padding:40px 34px;box-shadow:none;border-radius:14px}
+.paper.framed{padding:54px 34px}
+.frame.framed{width:calc(100% + 24px);padding-inline:32px}
+.photo.framed{border-radius:14px}
+dialog>div.framed{padding:36px 26px}dialog{padding:8px}
+.deco{width:66px;top:-34px}.ball{left:44px}.fly{right:40px}
+.tw{animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.tw{animation:none}}
+
+/* celeste delicado */
+:root{--blue:#2f6789;--cel:#bfe0f3;--cel2:#e3f2fb;--celline:#8fc4e4}
+button,a.btn,.paper button,.paper a.btn{background:linear-gradient(180deg,var(--cel2),var(--cel));color:#1f4a66;border:1px solid var(--celline);border-radius:99px;box-shadow:0 4px 14px rgba(80,150,195,.28)}
+button.alt,.paper button.alt{background:rgba(255,255,255,.6);color:var(--blue);border:1px solid var(--celline)}
+h1,h2,.paper h2,#inicio .caps,#gate .caps,.count b,#playlist>svg:not(.marco),section>p.caps,.venue,.alias,.attire figure{color:var(--blue)}
+.framed>svg.marco{color:#5f9fc6}
+.count div{background:var(--cel2);border-color:var(--celline)}
+.card{background:rgba(245,251,255,.82)}
+.paper{--paper:#f5fafd}
+nav{background:rgba(232,245,252,.95);border:1px solid var(--celline);box-shadow:0 6px 18px rgba(30,70,100,.22)}
+nav a{color:#1f4a66}
+input,select,textarea{border-color:var(--celline)}
+button:focus-visible,a:focus-visible{outline-color:var(--blue)}
+
+/* portada centrada, números alineados */
+body{font-variant-numeric:lining-nums}
+#inicio{min-height:100vh;min-height:100svh;box-sizing:border-box;justify-content:center;padding-block:40px 90px!important;gap:22px}
+#inicio .caps,#gate .caps{font-family:'Cinzel','Times New Roman',serif;font-variant-numeric:lining-nums;font-size:17px;letter-spacing:.18em;padding-left:.18em;line-height:1.6;width:100%;box-sizing:border-box}
+#inicio h1,#gate h1{width:100%;line-height:1.2}
+
+/* "Mis 15 años": segundo nivel de lectura, pegado al nombre */
+#inicio .caps:first-child,#gate .caps:first-child{font-weight:400;font-size:13px;letter-spacing:.32em;padding-left:.32em}
+#inicio .caps:first-child{margin-bottom:-8px}#gate .caps:first-child{margin-bottom:-4px}
+#inicio .caps:first-child,#gate .caps:first-child{color:#111}
+.sw{gap:8px}.sw>div{flex:1;min-width:0;letter-spacing:.08em;font-size:11px}.sw{width:100%}.sw i{width:50px;height:50px}.sw i::after{top:24px}.sw>div:first-child i::after{background:#fff}
+/* aire entre secciones */
+section.paper{margin-block:18px}
+/* estrellitas de la portada */
+#inicio{position:relative}
+.estrella{position:absolute;pointer-events:none;color:var(--blue);transform:translate(-50%,-50%)}
+/* brillo al pasar el mouse o tocar un botón */
+button,a.btn,nav a{transition:box-shadow .25s,filter .25s,transform .25s,background-color .25s}
+button:hover,a.btn:hover,button:active,a.btn:active,nav a:hover,nav a:active{box-shadow:0 0 10px 2px rgba(143,206,244,.55);filter:brightness(1.02);transform:translateY(-1px)}
+nav a:hover,nav a:active{background:#fff}
+.chispa{position:fixed;z-index:9;pointer-events:none;animation:chispa .9s ease-out forwards}
+@keyframes chispa{0%{opacity:0;transform:scale(.2) rotate(0)}30%{opacity:.7}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1) rotate(90deg)}}
+/* frase de portada y mismo espacio entre bloques */
+.frase{font-size:23px;font-style:italic;line-height:1.4;max-width:19em;text-wrap:balance}
+main>section:not(#inicio){margin-block:0 32px!important}
+main>section:not(#inicio):not(.paper){padding-block:0}
+/* nombre más grande, letra enlazada */
+/* el nombre ocupa todo el ancho de la pantalla */
+#inicio h1,#gate h1{font-size:clamp(130px,48vw,220px);line-height:1.05;white-space:nowrap;width:85vw;max-width:400px;flex:none}
+.nombre{display:inline-block;position:relative}
+.laI{position:absolute;overflow:visible}
+.base{display:inline-block;width:0;height:0;vertical-align:baseline}
+/* texto de botones centrado, mismo aire en los cuatro lados */
+button,a.btn,.paper button,.paper a.btn{display:inline-block;box-sizing:border-box;line-height:1;text-align:center;letter-spacing:.05em;padding:18px calc(18px - .05em) 18px 18px;text-box:trim-both cap alphabetic}
+nav{align-items:center}
+nav a{display:inline-block;line-height:1;text-align:center;padding:12px 9px;text-box:trim-both cap alphabetic}
+#cuando{white-space:pre-line}
+#inicio .caps:first-child{margin-bottom:-8px}#gate .caps:first-child{margin-bottom:-4px}
+/* más juntos */
+#inicio .caps:first-child{margin-bottom:-16px}#gate .caps:first-child{margin-bottom:-12px}
+#gate h1{margin-bottom:-14px}
+/* fecha y frase más arriba */
+#inicio #fecha{margin-top:-18px}#inicio .frase{margin-top:-8px}
+/* dress code compacto */
+#dress{gap:4px}#dress h2{margin-bottom:-4px}#dress p{line-height:1.3}#dress .caps{margin-top:8px}#dress .sw{margin-top:8px}
+/* Dónde compacto */
+#fiesta{gap:0;padding-top:30px}#fiesta h2{line-height:1.05}#fiesta .frame{margin-top:4px}#fiesta .frame.framed{padding-top:30px;gap:8px}
+/* centrado óptico: compensa el espacio que deja el interletrado al final */
+.caps,.kicker{padding-left:.2em}.kicker{padding-left:.34em}.sw>div{padding-left:.08em}
+#eleg span{display:inline-block;letter-spacing:.12em;margin-right:-.12em;white-space:nowrap}#brillo span{display:inline-block}
+.mapreal{width:100%;height:240px;border:0;border-radius:12px}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="gate">
+ <p class="caps">Mis 15 años</p><h1 aria-label="Isabella"><span class="nombre"><svg class="laI" viewBox="0 0 179.88 197.88" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M176.52 2.61C175.74 1.78 174.48 1.42 173.35 1.32C172.09 1.22 170.39 1.53 169.00 2.01C167.43 2.56 165.51 3.53 163.94 4.60C160.80 6.74 155.44 12.71 150.12 14.86C143.38 17.59 132.23 18.41 123.50 20.98C113.73 23.86 100.06 28.34 91.50 32.14C84.62 35.20 77.06 40.35 72.14 43.80C68.42 46.40 64.71 49.78 61.95 52.84C59.42 55.62 57.24 59.08 55.56 62.12C53.99 64.96 52.74 68.00 51.87 71.12C51.00 74.25 50.36 77.96 50.33 80.88C50.31 83.50 50.74 86.19 51.71 88.62C52.69 91.10 54.28 93.69 56.22 95.72C58.41 98.01 62.24 101.06 64.88 102.40C67.03 103.50 69.58 103.68 72.00 103.78C74.87 103.89 78.93 104.21 82.12 103.10C85.49 101.92 89.67 98.75 92.23 96.73C94.27 95.12 96.05 93.14 97.51 90.99C99.00 88.81 100.60 86.30 101.16 83.61C101.79 80.62 101.42 75.23 101.25 73.04C101.18 72.10 100.58 70.93 100.14 70.46C99.78 70.08 98.74 69.73 98.59 70.23C97.93 72.40 97.14 80.39 96.19 83.50C95.58 85.51 94.12 87.39 92.93 88.88C91.84 90.24 90.46 91.35 89.08 92.41C87.55 93.58 85.28 95.13 83.75 95.93C82.54 96.56 81.22 97.00 79.88 97.19C78.40 97.39 76.50 97.48 74.88 97.16C73.25 96.85 71.54 96.07 70.14 95.30C68.81 94.57 67.48 93.57 66.49 92.56C65.55 91.60 64.59 90.52 64.22 89.23C63.60 87.08 62.49 82.85 62.76 79.62C63.08 75.96 64.49 71.09 66.11 67.25C67.71 63.44 69.83 59.79 72.45 56.60C75.23 53.23 78.93 49.73 82.76 47.03C87.23 43.87 93.48 40.24 99.25 37.66C106.44 34.44 118.82 29.93 125.88 27.74C130.98 26.16 138.59 25.03 141.58 24.52C142.32 24.39 143.27 24.45 143.83 24.66C144.33 24.86 144.91 25.29 144.95 25.82C145.01 26.59 144.77 28.23 144.20 29.26C142.03 33.17 135.73 42.41 131.97 49.25C126.98 58.31 118.56 74.75 114.29 83.62C111.33 89.78 109.45 96.42 106.36 102.50C102.13 110.83 94.56 124.48 88.90 133.62C83.83 141.82 77.12 151.26 72.42 157.37C68.88 161.98 65.04 166.41 60.72 170.29C56.15 174.40 49.16 179.36 45.00 182.01C42.15 183.83 38.99 185.23 35.75 186.21C32.38 187.23 27.90 188.05 24.75 188.13C22.08 188.19 19.29 187.81 16.88 186.66C14.32 185.45 10.96 183.39 9.42 180.84C7.87 178.29 7.53 174.59 7.59 171.38C7.66 167.96 9.61 162.44 9.85 160.35C9.91 159.78 9.44 159.09 9.02 158.85C8.59 158.62 7.68 158.51 7.30 158.94C6.22 160.15 3.51 163.42 2.53 166.12C1.51 168.97 1.11 173.10 1.14 176.00C1.16 178.55 1.61 181.19 2.69 183.50C3.83 185.95 6.02 188.85 8.01 190.68C9.88 192.40 12.23 193.61 14.62 194.47C17.35 195.45 21.06 196.35 24.38 196.56C28.02 196.80 33.00 196.37 36.50 195.88C39.52 195.45 42.48 194.58 45.38 193.60C48.73 192.46 53.04 190.92 56.62 189.05C60.48 187.03 64.87 184.49 68.50 181.52C73.58 177.37 81.44 170.45 87.09 164.12C93.02 157.47 99.08 149.57 104.08 141.62C109.13 133.60 113.41 124.77 117.37 116.00C123.69 102.02 136.22 70.98 141.98 57.75C145.09 50.61 148.60 42.88 151.95 36.62C154.98 30.96 157.94 24.43 162.08 20.22C166.10 16.14 174.10 13.64 176.80 11.37C178.07 10.31 178.33 8.09 178.29 6.63C178.24 5.18 177.34 3.50 176.52 2.61Z"/></svg><i class="base"></i><span class="resto" aria-hidden="true">sabella</span></span></h1>
+ <p>¿Cómo querés ingresar a la invitación?</p>
+ <button data-enter="1">Ingresar con música</button>
+ <button class="alt" data-enter="0">Ingresar sin música</button>
+</div>
+<main id="app" hidden>
+ <section id="inicio" style="padding-top:64px"><p class="caps">Mis 15 años</p><h1 aria-label="Isabella"><span class="nombre"><svg class="laI" viewBox="0 0 179.88 197.88" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M176.52 2.61C175.74 1.78 174.48 1.42 173.35 1.32C172.09 1.22 170.39 1.53 169.00 2.01C167.43 2.56 165.51 3.53 163.94 4.60C160.80 6.74 155.44 12.71 150.12 14.86C143.38 17.59 132.23 18.41 123.50 20.98C113.73 23.86 100.06 28.34 91.50 32.14C84.62 35.20 77.06 40.35 72.14 43.80C68.42 46.40 64.71 49.78 61.95 52.84C59.42 55.62 57.24 59.08 55.56 62.12C53.99 64.96 52.74 68.00 51.87 71.12C51.00 74.25 50.36 77.96 50.33 80.88C50.31 83.50 50.74 86.19 51.71 88.62C52.69 91.10 54.28 93.69 56.22 95.72C58.41 98.01 62.24 101.06 64.88 102.40C67.03 103.50 69.58 103.68 72.00 103.78C74.87 103.89 78.93 104.21 82.12 103.10C85.49 101.92 89.67 98.75 92.23 96.73C94.27 95.12 96.05 93.14 97.51 90.99C99.00 88.81 100.60 86.30 101.16 83.61C101.79 80.62 101.42 75.23 101.25 73.04C101.18 72.10 100.58 70.93 100.14 70.46C99.78 70.08 98.74 69.73 98.59 70.23C97.93 72.40 97.14 80.39 96.19 83.50C95.58 85.51 94.12 87.39 92.93 88.88C91.84 90.24 90.46 91.35 89.08 92.41C87.55 93.58 85.28 95.13 83.75 95.93C82.54 96.56 81.22 97.00 79.88 97.19C78.40 97.39 76.50 97.48 74.88 97.16C73.25 96.85 71.54 96.07 70.14 95.30C68.81 94.57 67.48 93.57 66.49 92.56C65.55 91.60 64.59 90.52 64.22 89.23C63.60 87.08 62.49 82.85 62.76 79.62C63.08 75.96 64.49 71.09 66.11 67.25C67.71 63.44 69.83 59.79 72.45 56.60C75.23 53.23 78.93 49.73 82.76 47.03C87.23 43.87 93.48 40.24 99.25 37.66C106.44 34.44 118.82 29.93 125.88 27.74C130.98 26.16 138.59 25.03 141.58 24.52C142.32 24.39 143.27 24.45 143.83 24.66C144.33 24.86 144.91 25.29 144.95 25.82C145.01 26.59 144.77 28.23 144.20 29.26C142.03 33.17 135.73 42.41 131.97 49.25C126.98 58.31 118.56 74.75 114.29 83.62C111.33 89.78 109.45 96.42 106.36 102.50C102.13 110.83 94.56 124.48 88.90 133.62C83.83 141.82 77.12 151.26 72.42 157.37C68.88 161.98 65.04 166.41 60.72 170.29C56.15 174.40 49.16 179.36 45.00 182.01C42.15 183.83 38.99 185.23 35.75 186.21C32.38 187.23 27.90 188.05 24.75 188.13C22.08 188.19 19.29 187.81 16.88 186.66C14.32 185.45 10.96 183.39 9.42 180.84C7.87 178.29 7.53 174.59 7.59 171.38C7.66 167.96 9.61 162.44 9.85 160.35C9.91 159.78 9.44 159.09 9.02 158.85C8.59 158.62 7.68 158.51 7.30 158.94C6.22 160.15 3.51 163.42 2.53 166.12C1.51 168.97 1.11 173.10 1.14 176.00C1.16 178.55 1.61 181.19 2.69 183.50C3.83 185.95 6.02 188.85 8.01 190.68C9.88 192.40 12.23 193.61 14.62 194.47C17.35 195.45 21.06 196.35 24.38 196.56C28.02 196.80 33.00 196.37 36.50 195.88C39.52 195.45 42.48 194.58 45.38 193.60C48.73 192.46 53.04 190.92 56.62 189.05C60.48 187.03 64.87 184.49 68.50 181.52C73.58 177.37 81.44 170.45 87.09 164.12C93.02 157.47 99.08 149.57 104.08 141.62C109.13 133.60 113.41 124.77 117.37 116.00C123.69 102.02 136.22 70.98 141.98 57.75C145.09 50.61 148.60 42.88 151.95 36.62C154.98 30.96 157.94 24.43 162.08 20.22C166.10 16.14 174.10 13.64 176.80 11.37C178.07 10.31 178.33 8.09 178.29 6.63C178.24 5.18 177.34 3.50 176.52 2.61Z"/></svg><i class="base"></i><span class="resto" aria-hidden="true">sabella</span></span></h1><p class="caps" id="fecha"></p><p class="frase">Te invito a compartir conmigo una noche inolvidable.</p></section>
+ <section><div class="card"><h2>¿Cuánto falta?</h2><div class="count">
+  <div><b id="d">--</b><span>días</span></div><div><b id="h">--</b><span>horas</span></div><div><b id="m">--</b><span>min</span></div><div><b id="s">--</b><span>seg</span></div></div></div></section>
+ <section id="fiesta" class="paper"><h2>Dónde</h2><div class="frame">
+ <p class="kicker">Fiesta</p><p class="venue" id="salon"></p><p>Av. Francisco Beiró 4526, CABA</p><p id="cuando"></p>
+ <a class="btn" id="mapa" target="_blank" rel="noopener" hidden>Cómo llegar</a>
+ <iframe class="mapreal" title="Mapa de Ble Eventos" loading="lazy" src="https://www.google.com/maps?q=Av.%20Francisco%20Beir%C3%B3%204526%2C%20Ciudad%20Aut%C3%B3noma%20de%20Buenos%20Aires&z=16&output=embed"></iframe></div></section>
+ <section id="dress" class="paper"><h2>Dress code</h2><p class="venue" id="eleg"><span>ELEGANTE</span></p><p id="brillo"><span>Vení con todo tu brillo.</span></p>
+ <p class="caps" style="font-size:12px">Colores reservados para la quinceañera</p>
+ <div class="sw"><div><i style="background:#1f3f8f"></i>Azul</div><div><i style="background:#8fc4e4"></i>Celeste</div><div><i style="background:#fdfdfd"></i>Blanco</div><div><i style="background:conic-gradient(#eee,#9a9aa6,#eee,#9a9aa6,#eee)"></i>Plateado</div></div></section>
+ <section id="playlist" class="paper"><h2>Playlist</h2><p>¿Qué canción no puede faltar en la fiesta?<br>Buscala y sumala a la playlist.</p><a class="btn" id="spot" target="_blank" rel="noopener" hidden>Sumá tu canción</a><button id="nospot">Sumá tu canción</button><p id="spotmsg" role="status"></p></section>
+ <section id="confirmar"><div class="card"><h2>¿Venís?</h2><p>Confirmá tu asistencia</p><a class="btn" href="https://docs.google.com/spreadsheets/d/1afn3IdirimMZncW73UaIWJYEkdqMChu3T2LvrFi7jtk/edit?usp=sharing" target="_blank" rel="noopener">Confirmar</a></div></section>
+ <section id="regalo" class="paper"><h2>Regalos</h2><p>Tu presencia es mi mejor regalo. Si querés hacerme un regalo, te dejo los alias.</p><p class="alias">isabella.20122</p><button class="alt" data-alias="isabella.20122">Copiar alias</button><p class="alias">candeerodrigue.zz</p><button class="alt" data-alias="candeerodrigue.zz">Copiar alias</button></section>
+ <section><h2>¡Te espero!</h2><p class="caps">Isabella</p></section>
+</main>
+<nav id="nav" hidden><a href="#fiesta">Fiesta</a><a href="#dress">Dress</a><a href="#playlist">Playlist</a><a href="#regalo">Regalo</a><a href="#confirmar">Confirmar</a><a href="#" id="mus" hidden>♪</a></nav>
+<audio id="au" loop></audio>
+<script>
+// DATOS: completar acá
+const C={fecha:"2027-04-17T21:00:00-03:00",hora:"de 21:00 a 03:00 hs",salon:"Ble Eventos",direccion:"Av. Francisco Beiró 4526, C1419HZU, Ciudad Autónoma de Buenos Aires",whatsapp:"",planilla:"",alias:"",spotify:"https://open.spotify.com/playlist/6cbPQUD4MNJjGl5uVe71Dj?si=GnS5MiDiRcmXRKKWBX26lg&utm_source=whatsapp&pi=i13W7O4AR_yUg&sci=spotify%3Acard-config%3A4yPwUbBhdkkBA6aErmSjKI",musica:"tema.mp3"}; // fecha: "2027-03-20T21:30:00-03:00"
+const $=id=>document.getElementById(id);
+const F=C.fecha?new Date(C.fecha):null, tz={timeZone:"America/Argentina/Buenos_Aires"};
+$("fecha").textContent=F?F.toLocaleDateString("es-AR",{day:"numeric",month:"long",year:"numeric",...tz}):"Fecha a confirmar";
+$("cuando").textContent=F?F.toLocaleDateString("es-AR",{weekday:"long",day:"numeric",month:"long",...tz})+"\n"+(C.hora||"horario a confirmar"):"Día y horario a confirmar";
+$("salon").textContent=C.salon;
+if(C.spotify){$("spot").href=C.spotify;$("spot").hidden=false;$("nospot").hidden=true}
+$("nospot").onclick=()=>$("spotmsg").textContent="Todavía falta cargar el link de Spotify.";
+if(C.direccion){$("mapa").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(C.salon+" "+C.direccion);$("mapa").hidden=false;}
+document.querySelectorAll("[data-alias]").forEach(b=>b.addEventListener("click",()=>{const a=b.dataset.alias,sel=()=>{getSelection().selectAllChildren(b.previousElementSibling);b.textContent="Seleccionado"};
+ navigator.clipboard?navigator.clipboard.writeText(a).then(()=>b.textContent="Copiado",sel):sel()}));
+if(F){const t=()=>{let x=Math.max(0,F-Date.now())/1000|0;$("d").textContent=x/86400|0;$("h").textContent=(x/3600|0)%24;$("m").textContent=(x/60|0)%60;$("s").textContent=x%60};t();setInterval(t,1000)}
+document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>$(b.dataset.open).showModal());
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest("dialog").close());
+const au=$("au");if(C.musica){au.src=C.musica}
+$("mus").onclick=e=>{e.preventDefault();au.paused?au.play():au.pause()};
+document.querySelectorAll("[data-enter]").forEach(b=>b.onclick=()=>{if(b.dataset.enter==="1"&&C.musica){$("mus").hidden=false;au.play().catch(()=>{})}$("gate").hidden=true;$("app").hidden=false;$("nav").hidden=false;scrollTo(0,0)});
+// marco de estrellitas
+function marco(el){const W=el.offsetWidth,H=el.offsetHeight;if(!W)return;
+ const o=10,g=9,x0=o,x1=o+g,x3=W-o,x2=x3-g,y0=o,y1=o+g,y3=H-o,y2=y3-g,c=24,X=f=>x0+(x3-x0)*f,Y=f=>y0+(y3-y0)*f;
+ const L=d=>`<path d="${d}" fill="none" stroke="currentColor" stroke-width="1"/>`,dot=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="currentColor"/>`;
+ let n=0;const star=(x,y,r,fill)=>`<path class="tw" style="animation-delay:-${(n++*.37).toFixed(2)}s" d="M${x} ${y-r}Q${x+r*.18} ${y-r*.18} ${x+r} ${y}Q${x+r*.18} ${y+r*.18} ${x} ${y+r}Q${x-r*.18} ${y+r*.18} ${x-r} ${y}Q${x-r*.18} ${y-r*.18} ${x} ${y-r}Z" fill="${fill?"currentColor":"none"}" stroke="currentColor"/>`;
+ const s=el.querySelector(":scope>svg.marco")||el.appendChild(document.createElementNS("http://www.w3.org/2000/svg","svg"));
+ s.setAttribute("class","marco");s.setAttribute("aria-hidden","true");
+ const tx=X(.6),bx=X(.4),ly=Y(.4),ry=Y(.57);
+ s.innerHTML=L(`M${x0} ${ly-13}V${y0+c}A${c} ${c} 0 0 0 ${x0+c} ${y0}H${tx-14}`)+star(tx-7,y0,6,0)+star(tx+7,y0,6,1)
+ +L(`M${tx+24} ${y0}H${x2}V${ry+14}`)+L(`M${tx+4} ${y1}H${x3}V${ry-22}`)+dot(tx-14,y1,2.5)+L(`M${tx-14} ${y1}H${x1}V${ly-24}`)+dot(x1,ly-24,2.5)
+ +star(x0,ly-6,6,0)+star(x0,ly+8,6,1)+L(`M${x1} ${ly-10}V${y3}H${bx-24}`)+L(`M${x0} ${ly+22}V${y2}H${bx+4}`)
+ +star(x3,ry-8,6,1)+star(x3,ry+6,6,0)+L(`M${x3} ${ry+12}V${y3-c}A${c} ${c} 0 0 0 ${x3-c} ${y3}H${bx+13}`)+star(bx+7,y3,6,0)+star(bx-7,y3,6,1)
+ +dot(x2,ry+20,2.5)+L(`M${x2} ${ry+20}V${y2}H${bx+16}`)+dot(bx+16,y2,2.5)+star(x1,y1,10,1)+star(x2,y2,10,1)}
+{const ro=new ResizeObserver(es=>es.forEach(e=>marco(e.target)));
+ document.querySelectorAll(".card,.frame,.photo,.paper:not(#fiesta),dialog>div").forEach(el=>{el.classList.add("framed");ro.observe(el)})}
+// estrellitas sueltas en la entrada y la portada
+[["14","10",30,1],["80","8",18,0],["68","16",12,1],["30","21",14,0],["88","27",34,1],["9","32",18,0],["92","44",12,1],["6","55",12,1],["87","73",20,0],["15","76",34,1],["28","78",16,0],["72","76",28,1],["52","85",12,1],["50","13",10,1],["12","86",14,0],["90","83",12,1]]
+.forEach(([x,y,t,f],i)=>["gate","inicio"].forEach(id=>$(id).insertAdjacentHTML("beforeend",`<svg class="estrella" style="left:${x}%;top:${y}%" width="${t}" height="${t}" viewBox="-11 -11 22 22" aria-hidden="true"><path class="tw" style="animation-delay:-${(i*.41).toFixed(2)}s" d="M0 -10Q1.8 -1.8 10 0Q1.8 1.8 0 10Q-1.8 1.8 -10 0Q-1.8 -1.8 0 -10Z" fill="${f?"currentColor":"none"}" stroke="currentColor"/></svg>`)));
+// la I es un vector; se ubica según la s y la altura de la letra real, y todo queda centrado
+function ajustar(){document.querySelectorAll("#gate h1,#inicio h1").forEach(e=>{const n=e.firstElementChild,I=n.querySelector(".laI"),b=n.querySelector(".base"),r=n.querySelector(".resto");
+ e.style.fontSize="";n.style.transform="";const max=e.clientWidth;if(!max)return;const x=document.createElement("canvas").getContext("2d");
+ const medir=()=>{const s=getComputedStyle(e);x.font=s.fontSize+" "+s.fontFamily;const xh=x.measureText("a").actualBoundingBoxAscent,izq=r.offsetLeft-x.measureText("s").actualBoundingBoxLeft+-1.2019*xh,der=r.offsetLeft+x.measureText("sabella").actualBoundingBoxRight;return{xh,izq,der}};
+ let m=medir();if(m.der-m.izq>max){e.style.fontSize=parseFloat(getComputedStyle(e).fontSize)*max/(m.der-m.izq)+"px";m=medir()}
+ I.style.cssText=`left:${m.izq}px;top:${b.offsetTop+(-2.0179)*m.xh}px;width:${1.9766*m.xh}px;height:${2.1745*m.xh}px`;
+ n.style.transform=`translateX(${n.offsetWidth/2-(m.izq+m.der)/2}px)`})}
+document.fonts.ready.then(ajustar);document.fonts.load("100px 'Great Vibes'").then(ajustar,()=>{});addEventListener("load",ajustar);addEventListener("resize",ajustar);document.querySelectorAll("[data-enter]").forEach(b=>b.addEventListener("click",()=>setTimeout(ajustar,0)));
+// "Elegante" ocupa el mismo ancho que la frase de abajo
+function igualar(){const a=document.querySelector("#eleg span"),b=document.querySelector("#brillo span");a.style.fontSize="";if(!a.offsetWidth)return;
+ const w=a.getBoundingClientRect().width-parseFloat(getComputedStyle(a).letterSpacing);a.style.fontSize=parseFloat(getComputedStyle(a).fontSize)*b.getBoundingClientRect().width/w+"px"}
+document.fonts.ready.then(igualar);addEventListener("load",igualar);addEventListener("resize",igualar);document.querySelectorAll("[data-enter]").forEach(b=>b.addEventListener("click",()=>{setTimeout(igualar,0);setTimeout(igualar,400)}));
+// chispas en los botones
+function chispas(el){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;const r=el.getBoundingClientRect();
+ for(let i=0;i<5;i++){const a=i/5*Math.PI*2+Math.random()*.5,x=r.left+r.width/2+Math.cos(a)*r.width/2,y=r.top+r.height/2+Math.sin(a)*r.height/2,t=6+Math.random()*6;
+  document.body.insertAdjacentHTML("beforeend",`<svg class="chispa" width="${t}" height="${t}" viewBox="-11 -11 22 22" aria-hidden="true" style="left:${x-t/2}px;top:${y-t/2}px;--dx:${Math.cos(a)*12}px;--dy:${Math.sin(a)*12}px;animation-delay:${Math.random()*.15}s"><path d="M0 -10Q1.8 -1.8 10 0Q1.8 1.8 0 10Q-1.8 1.8 -10 0Q-1.8 -1.8 0 -10Z" fill="${["#fff","#8fc4e4","#5f9fc6"][i%3]}"/></svg>`);
+  const s=document.body.lastElementChild;setTimeout(()=>s.remove(),1100)}}
+document.querySelectorAll("button,a.btn,nav a").forEach(b=>{b.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")chispas(b)});b.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse")chispas(b)})});
+// fondo con brillitos
+const cv=$("bg"),g=cv.getContext("2d"),img=new Image(),W=540,H=960;let P=[],last=0;
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function spark(t){const c=Math.random()<.6;let x=c?W/2+(Math.random()+Math.random()+Math.random()-1.5)*W*.6:Math.random()*W,y=c?H*.48+(Math.random()+Math.random()+Math.random()-1.5)*H*.38:Math.random()*H;
+ const big=Math.random()<.05;return{x,y,r:big?7+Math.random()*8:1+Math.random()**2*5,a:big?.45:.6+Math.random()*.4,t0:t,L:200+Math.random()*600,c:["#fff","#fff","#eef","#fff6ea"][Math.random()*4|0]}}
+function size(){const d=Math.min(devicePixelRatio||1,2);cv.width=cv.clientWidth*d;cv.height=cv.clientHeight*d}
+function draw(t){if(!still)requestAnimationFrame(draw);if(t-last<33&&!still)return;last=t;
+ const k=Math.max(cv.width/W,cv.height/H);g.setTransform(k,0,0,k,(cv.width-W*k)/2,(cv.height-H*k)/2);g.globalAlpha=1;g.drawImage(img,0,0,W,H);
+ P.forEach((p,i)=>{let e=(t-p.t0)/p.L;if(e>=1){p=P[i]=spark(t);e=0}g.globalAlpha=p.a*(still?1:Math.min(1,1.6*Math.sin(Math.PI*Math.max(0,e))));g.fillStyle=p.c;g.beginPath();g.arc(p.x,p.y,p.r,0,7);g.fill()})}
+img.onload=()=>{size();P=Array.from({length:700},()=>{const p=spark(0);p.t0=-Math.random()*p.L;return p});addEventListener("resize",()=>{size();if(still)draw(0)});still?draw(0):requestAnimationFrame(draw)};
+img.src="fondo.jpg";
+</script>
+</body>
+</html>
